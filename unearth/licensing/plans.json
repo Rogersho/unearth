@@ -1,0 +1,32 @@
+{
+  "_comment": "Unearth is free. Every plan costs 0. Edit prices/features here later; set remote_url to load this file from a server instead.",
+  "currency": "USD",
+  "active_plan": "community",
+  "remote_url": "",
+  "plans": [
+    {
+      "id": "community",
+      "name": "Community",
+      "price": 0,
+      "billing": "forever",
+      "description": "Everything, free for everyone.",
+      "features": ["*"]
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "price": 0,
+      "billing": "forever",
+      "description": "Reserved for future paid features. Currently free.",
+      "features": ["*"]
+    },
+    {
+      "id": "technician",
+      "name": "Technician",
+      "price": 0,
+      "billing": "forever",
+      "description": "For repair shops and IT teams. Currently free.",
+      "features": ["*"]
+    }
+  ]
+}
